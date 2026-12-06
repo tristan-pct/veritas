@@ -1,0 +1,163 @@
+[
+  {
+    "id": "eco-climat-volcans",
+    "category": "ecologie",
+    "myth": "« Les volcans émettent plus de CO2 que les humains »",
+    "title": "Volcans vs humains",
+    "hook": "Les émissions volcaniques représentent environ 1 % des émissions humaines de CO2.",
+    "mechanism": [
+      "Les émissions volcaniques mondiales (éruptions + diffusion permanente) libèrent ~0,3 gigatonne de carbone par an. Les activités humaines en émettent ~10 gigatonnes par an.",
+      "Ensuite, contrairement aux volcans, le carbone fossile humain s'accumule : le CO2 stay des décennies à des siècles dans l'atmosphère, ce qui explique la hausse de plus de 50 % du CO2 atmosphérique depuis 1850.",
+      "Même le Pinatubo (1991), la plus grande éruption récente, a émis l'équivalent de quelques jours d'émissions humaines."
+    ],
+    "figures": [
+      { "value": "~1 %", "label": "part des émissions volcaniques mondiales comparée aux émissions humaines de CO2", "source": "USGS, Volcanic gases / Global Carbon Project" },
+      { "value": "~37 Gt CO2/an", "label": "émissions humaines de CO2 (fossile + usage des sols)", "source": "Global Carbon Budget 2023" },
+      { "value": "+50 %", "label": "hausse de la concentration atmosphérique de CO2 depuis l'ère industrielle", "source": "NOAA / courbe de Keeling" }
+    ],
+    "established": [
+      "Les émissions humaines dépassent largement les émissions volcaniques annuelles.",
+      "L'augmentation du CO2 atmosphérique est d'origine fossile : la signature isotopique du carbone ajouté le prouve."
+    ],
+    "debated": [
+      "Les puits de carbone (océans, forêts) absorberont une part variable du CO2 émis : la vitesse exacte d'absorption est incertaine."
+    ],
+    "takeaway": "L'argument « les volcans polluent plus » est faux d'un facteur ~100.",
+    "sources": [
+      "USGS, volcanoes.usgs.gov,Volcanic Gases and Climate",
+      "Global Carbon Project, Global Carbon Budget 2023",
+      "NOAA, Global Monitoring Laboratory"
+    ],
+    "readingMinutes": 2
+  },
+  {
+    "id": "eco-renouvelables-cout",
+    "category": "ecologie",
+    "myth": "« Les énergies renouvelables coûtent plus cher que le fossile »",
+    "title": "Le coût réel des renouvelables",
+    "hook": "Le solaire et l'éolien terrestre produisent désormais l'électricité la moins chère de l'histoire, mais le coût complet du système dépend du stockage.",
+    "mechanism": [
+      "Le coût actualisé de l'électricité (LCOE) du solaire et de l'éolien terrestre a chuté de ~90 % depuis 2010, sous le coût du charbon et du gaz dans la plupart des régions.",
+      "Ce LCOE ne dit pas tout : une électricité intermittente nécessite du stockage, des réseaux renforcés et du pilotage de la demande. C'est le « coût système » qui fait débat, pas le coût du kWh produit.",
+      "L'argument du « renouvelable cher » mélange donc deux choses : le kWh renouvelable seul est souvent le moins cher ; le système 100 % renouvelable avec stockage reste un chantier en cours."
+    ],
+    "figures": [
+      { "value": "-90 %", "label": "baisse du coût du solaire photovoltaïque depuis 2010", "source": "IRENA, Renewable Power Generation Costs 2023" },
+      { "value": "~30-50 €/MWh", "label": "LCOE solaire et éolien terrestre, sous les coûts du charbon et du gaz neufs", "source": "Lazard LCOE+ 2024 / IRENA 2023" },
+      { "value": "> 40 %", "label": "part du renouvelable dans l'électricité mondiale en 2023, sans augmentation des prix de gros", "source": "Ember, Global Electricity Review 2024" }
+    ],
+    "established": [
+      "Le LCOE du solaire et de l'éolien terrestre est devenu inférieur à celui des centrales fossiles neuves.",
+      "Le stockage massif (batteries, STEP) est aujourd'hui le principal verrou technique d'un système 100 % renouvelable."
+    ],
+    "debated": [
+      "Le coût d'un système électrique à très forte part renouvelable varie fortement selon les hypothèses (autonomie, réseaux, flexibilité).",
+      "Le nucléaire a-t-il sa place dans le mix : le débat porte sur les coûts réels du parc neuf."
+    ],
+    "takeaway": "Produire un kWh solaire ou éolien est devenu très bon marché ; le vrai enjeu est le coût du stockage et des réseaux.",
+    "sources": [
+      "IRENA, Renewable Power Generation Costs 2023",
+      "Lazard, Levelized Cost of Energy+, 2024",
+      "Ember, Global Electricity Review 2024"
+    ],
+    "readingMinutes": 3
+  },
+  {
+    "id": "eco-recyclage",
+    "category": "ecologie",
+    "myth": "« Recycler suffit à régler le problème des déchets »",
+    "title": "Recyclage : l'illusion confortable",
+    "hook": "Seuls ~9 % du plastique mondial ont déjà été recyclé ; le recyclage est utile mais il est le 3e étage de la hiérarchie, après réduire et réutiliser.",
+    "mechanism": [
+      "L'OCDE estime que 9 % des déchets plastiques mondiaux sont recyclés, 19 % incinérés, ~50 % mis en décharge, le reste dispersé ou brûlé à l'air libre.",
+      "Beaucoup de plastiques ne sont pas recyclables en boucle : le recyclage mécanique dégrade les propriétés, et les couches multi-matières (barquettes, sachets) ne sont généralement pas recyclables du tout.",
+      "La hiérarchie des déchets reste la règle d'or : réduire (moins produire), réutiliser, puis recycler. Recycler un suremballage reste moins bon que ne pas le produire."
+    ],
+    "figures": [
+      { "value": "9 %", "label": "part du plastique mondial effectivement recyclée", "source": "OCDE, Global Plastics Outlook 2022" },
+      { "value": "×2", "label": "production mondiale de plastique attendue d'ici 2060 (sans politique nouvelle)", "source": "OCDE, 2022" },
+      { "value": "~50 %", "label": "plastiques mis en décharge chaque année dans le monde", "source": "OCDE, 2022" }
+    ],
+    "established": [
+      "La grande majorité du plastique produit n'a jamais été recyclée.",
+      "Réduire à la source et réutiliser sont prioritaires sur le recyclage dans la hiérarchie officielle des déchets."
+    ],
+    "debated": [
+      "Le recyclage chimique (dépolymérisation) pourrait élargir la palette des plastiques recyclables : maturité industrielle encore partielle.",
+      "Les consignes de tri harmonisées et la responsabilité élargie du producteur sont débattues dans leur efficacité réelle."
+    ],
+    "takeaway": "Recycler est mieux que jeter, mais ce n'est pas la solution au problème ; c'est le dernier filet de sécurité.",
+    "sources": [
+      "OCDE, Global Plastics Outlook, 2022",
+      "Convention de Bâle, déchets plastiques",
+      "ADEME, hiérarchie des déchets"
+    ],
+    "readingMinutes": 3
+  },
+  {
+    "id": "eco-viande",
+    "category": "ecologie",
+    "myth": "« La viande n'a pas grand-chose à voir avec le climat »",
+    "title": "Viande et climat",
+    "hook": "L'élevage représente ~12-15 % des émissions mondiales de gaz à effet de serre, dont une grande part vient du méthane des ruminants.",
+    "mechanism": [
+      "Les ruminants (bovins, ovins) produisent du méthane (CH4) par fermentation entérique. Le méthane a un pouvoir de réchauffement ~28 fois celui du CO2 sur 100 ans, mais il ne reste qu'une dizaine d'années dans l'air.",
+      "S'y ajoutent le changement d'usage des sols (déforestation pour pâturages et soja), les engrais (protoxyde d'azote) et l'énergie de la filière.",
+      "L'empreinte varie énormément selon les systèmes : bœuf d'élevage intensif ou extensif, pays, chaîne. Le poulet a une empreinte ~5 à 10 fois plus faible que le bœuf par kg.",
+      "Paradoxe climatique : réduire le méthane produit des effets rapides ; c'est un levier court terme puissant pour le climat."
+    ],
+    "figures": [
+      { "value": "12-15 %", "label": "part de l'élevage dans les émissions mondiales de GES", "source": "FAO, Gerber et al. 2013 ; FAO 2023" },
+      { "value": "x28", "label": "pouvoir de réchauffement du méthane vs CO2 sur 100 ans", "source": "GIEC AR6" },
+      { "value": "60 kg CO2e/kg", "label": "empreinte moyenne du bœuf, contre ~6 kg pour le poulet", "source": "Poore & Nemecek, Science 2018" }
+    ],
+    "established": [
+      "L'élevage, surtout bovin, est une des premières sources agricoles de GES.",
+      "Réduire sa consommation de ruminants, même partiellement, diminue nettement l'empreinte alimentaire."
+    ],
+    "debated": [
+      "Le rôle des prairies comme puits de carbone (séquestration dans les sols) : réel mais limité et réversible, l'ampleur est très discutée.",
+      "La place optimale de l'élevage dans les écosystèmes (biodiversité, sols) fait l'objet de débats agronomiques vifs."
+    ],
+    "takeaway": "Ce n'est pas « manger ou ne pas manger de viande » : c'est surtout la quantité de ruminants qui pèse sur le climat.",
+    "sources": [
+      "FAO, Tackling Climate Change Through Livestock, 2013",
+      "Poore & Nemecek, Reducing food's environmental impacts, Science, 2018",
+      "GIEC, Sixième rapport d'évaluation (AR6)"
+    ],
+    "readingMinutes": 3
+  },
+  {
+    "id": "eco-avion-voiture",
+    "category": "ecologie",
+    "myth": "« Ma voiture pollue moins que l'avion »",
+    "title": "Avion vs voiture : ça dépend",
+    "hook": "Au kilomètre parcouru et par passager, une voiture seule peut émettre autant ou plus qu'un vol long courrier, mais tout dépend du remplissage.",
+    "mechanism": [
+      "Un avion de ligne émet ~100-250 g CO2e par passager-kilomètre (selon remplissage et distance). Une voiture essence avec seul le conducteur émet ~150-250 g CO2e/km.",
+      "À quatre passagers, la voiture devient bien meilleure que l'avion (~40-60 g CO2e/pkm) ; seul, c'est comparable ou pire.",
+      "Le train, lui, est presque partout le grand gagnant : ~5-30 g CO2e/pkm sur réseau électrifié (dont le contenu carbone du mix électrique).",
+      "Attention aussi aux effets non-CO2 de l'aviation (traînées de condensation, NOx à haute altitude) qui doublent environ son impact réel par rapport au seul CO2."
+    ],
+    "figures": [
+      { "value": "~100-250 g", "label": "CO2e par passager-km en avion", "source": "ADEME, guide des valeurs d'émission" },
+      { "value": "~150-250 g", "label": "CO2e par km d'une voiture essence avec conducteur seul", "source": "ADEME" },
+      { "value": "x2", "label": "facteur multiplicateur de l'impact total de l'aviation si on inclut les effets non-CO2", "source": "Lee et al., Atmospheric Environment 2021" }
+    ],
+    "established": [
+      "Le train est presque toujours l'option la moins émissive au kilomètre.",
+      "L'avion à remplissage élevé peut émettre moins qu'une voiture seule sur la même distance."
+    ],
+    "debated": [
+      "Le facteur de doublement des effets non-CO2 de l'aviation : sa valeur exacte reste débattue (1,5 à 3 selon les études).",
+      "Les carburants durables (SAF) à grande échelle : faisabilité et coûts incertains."
+    ],
+    "takeaway": "L'avion n'est pas toujours le pire choix au km : c'est le remplissage du véhicule qui décide, et le train reste imbattable.",
+    "sources": [
+      "ADEME, guide des facteurs d'émission",
+      "Lee et al., The contribution of global aviation to anthropogenic climate forcing, Atmospheric Environment, 2021",
+      "IEA, aviation emissions"
+    ],
+    "readingMinutes": 3
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "id": "categorie-sujet",
+  "category": "economie",
+  "myth": "« L'idée reçue telle qu'on la voit sur les réseaux »",
+  "title": "Titre court de la carte",
+  "hook": "Une phrase d'accroche qui reformule le problème en une ligne nuancée.",
+  "mechanism": [
+    "Premier paragraphe : le mécanisme réel expliqué simplement (2-4 phrases).",
+    "Deuxième paragraphe : la nuance clé, le facteur que l'idée reçue ignore.",
+    "Troisième paragraphe (optionnel) : ce que ça change en pratique."
+  ],
+  "figures": [
+    {
+      "value": "12 %",
+      "label": "Ce que le chiffre mesure, précisément",
+      "source": "Institution, rapport, année"
+    }
+  ],
+  "established": [
+    "Un fait solide, avec un haut niveau de preuve.",
+    "Un second fait établi."
+  ],
+  "debated": [
+    "Une incertitude ou un désaccord scientifique honnête.",
+    "Une question encore ouverte."
+  ],
+  "takeaway": "La synthèse en une phrase, nuancée.",
+  "sources": [
+    "Institution A, Titre du rapport, année",
+    "Auteur et al., Titre de l'étude, revue, année"
+  ],
+  "readingMinutes": 3
+}

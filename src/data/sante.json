@@ -1,0 +1,193 @@
+[
+  {
+    "id": "sante-vaccins-autisme",
+    "category": "sante",
+    "myth": "« Les vaccins causent l'autisme »",
+    "title": "Vaccins et autisme : l'origine d'une fake news",
+    "hook": "L'étude à l'origine de cette croyance a été rétractée pour fraude ; des études sur des millions d'enfants n'ont trouvé aucun lien.",
+    "mechanism": [
+      "En 1998, Andrew Wakefield publie une étude sur 12 enfants suggérant un lien vaccin ROR-autisme. L'enquête du BMJ a montré que les données étaient manipulées ; l'article a été rétracté en 2010 et Wakehead radié.",
+      "Depuis, des cohortes massives n'ont trouvé aucune association : une étude danoise sur plus de 650 000 enfants, une étude suédoise sur 1,2 million d'enfants, et des méta-analyses convergent vers un risque relatif de ~1.",
+      "L'autisme a une forte composante génétique : les signes apparaissent souvent avant même l'âge des premiers vaccins, ce qui explique la corrélation temporelle sans causalité."
+    ],
+    "figures": [
+      { "value": "0", "label": "lien trouvé entre ROR et autisme dans une cohorte danoise de 657 461 enfants", "source": "Hviid et al., Annals of Internal Medicine, 2019" },
+      { "value": "1 266 000", "label": "enfants suivis dans l'étude suédoise : aucun excès de risque", "source": "Taylor et al., Vaccine, 2014 (méta-analyse de cohortes)" },
+      { "value": "2010", "label": "année de rétractation officielle de l'étude Wakefield pour fraude", "source": "The Lancet / BMJ" }
+    ],
+    "established": [
+      "Aucune étude de qualité n'a jamais établi de lien vaccin-autisme.",
+      "Le ROR a fait chasser la rougeole de ~95 % dans les pays à forte couverture vaccinale."
+    ],
+    "debated": [
+      "Les mécanismes précis de l'autisme (gènes, environnement prénatal) restent activement recherchés.",
+      "Le calendrier vaccinal optimal (nombre de doses, âges) fait l'objet d'ajustements réguliers."
+    ],
+    "takeaway": "Le lien vaccins-autisme est l'un des mythes les plus solides de la médecine moderne, et l'un des plus clairement invalidés.",
+    "sources": [
+      "Hviid et al., Measles-Mumps-Rubella Vaccination and Autism, Annals of Internal Medicine, 2019",
+      "Taylor, Swerdfeger, Eslick, Vaccines are not associated with autism, Vaccine, 2014",
+      "Godlee, Smith, Marcovitch, Wakefield's article linking MMR vaccine and autism was fraudulent, BMJ, 2011"
+    ],
+    "readingMinutes": 3
+  },
+  {
+    "id": "sante-micro-ondes",
+    "category": "sante",
+    "myth": "« Le micro-ondes détruit les nutriments et rend radioactif »",
+    "title": "Le micro-ondes, ennemi des nutriments ?",
+    "hook": "Le micro-ondes chauffe par agitation des molécules d'eau ; il n'altère pas plus les nutriments qu'une cuisson classique, souvent moins.",
+    "mechanism": [
+      "Le four à micro-ondes utilise des ondes non ionisantes (~2,45 GHz) qui font vibrer les molécules d'eau : c'est un chauffage, pas une irradiation. Il ne rend pas les aliments radioactifs.",
+      "Toute cuisson dégrade une partie des vitamines thermosensibles (C, B9). Le micro-ondes, avec des temps courts et peu d'eau, préserve souvent mieux les nutriments que l'ébullition prolongée.",
+      "Les seuls risques réels sont thermiques (brûlures, explosions d'œufs) et liés aux contenants inadaptés, pas à la technologie."
+    ],
+    "figures": [
+      { "value": "2,45 GHz", "label": "fréquence des micro-ondes, non ionisante (mêmes ondes que le Wi-Fi, à puissance supérieure)", "source": "norme IEC / ANSES" },
+      { "value": "-20 à -40 %", "label": "moins de vitamine C perdue au micro-ondes qu'à l'eau bouillante selon les aliments", "source": "études de composition nutritionnelle, USDA" },
+      { "value": "0", "label": "radioactivité induite par un chauffage micro-ondes", "source": "principe physique des ondes non ionisantes" }
+    ],
+    "established": [
+      "Le micro-ondes ne rend pas les aliments radioactifs.",
+      "Les temps courts et la faible quantité d'eau préservent mieux les vitamines hydrosolubles."
+    ],
+    "debated": [
+      "Certains composés se forment différemment selon le mode de cuisson (acrylamide, etc.) : les niveaux dépendent surtout de la température atteinte.",
+      "Les effets à long terme des chauffages répétés dans des contenants plastiques inadaptés sont en cours d'étude."
+    ],
+    "takeaway": "Le micro-ondes est l'un des modes de cuisson les plus doux pour les nutriments, contrairement à sa réputation.",
+    "sources": [
+      "ANSES, rapport sur les fours à micro-ondes",
+      "USDA, table de rétention des nutriments"
+    ],
+    "readingMinutes": 3
+  },
+  {
+    "id": "sante-5g",
+    "category": "sante",
+    "myth": "« La 5G rend malade »",
+    "title": "5G, ondes et santé",
+    "hook": "Les ondes 5G sont non ionisantes, comme la 4G, le Wi-Fi et la radio ; leur danger éventuel se situe uniquement dans l'échauffement des tissus.",
+    "mechanism": [
+      "Les fréquences 5G vont de ~700 MHz à ~3,5 GHz (et quelques bandes millimétriques à 26 GHz). Aucune n'a l'énergie suffisante pour casser une liaison chimique ou endommager l'ADN, contrairement aux UV ou aux rayons X.",
+      "Le seul effet biologique établi des radiofréquences est thermique : chauffer les tissus au-delà d'un seuil. Les normes d'exposition (CIPR/ICNIRP) sont fixées avec une large marge sous ce seuil.",
+      "Les niveaux mesurés en 5G dans l'environnement sont souvent inférieurs à ceux de la 4G existante, car la 5G utilise des antennes plus directives et à plus faible portée."
+    ],
+    "figures": [
+      { "value": "< 1/50", "label": "niveau d'exposition mesuré en 5G comparé à la limite normative, en conditions réelles", "source": "ANFR, mesures 2022-2024" },
+      { "value": "26 GHz", "label": "fréquence 5G millimétrique, toujours non ionisante", "source": "ICNIRP 2020" },
+      { "value": "0", "label": "effet non thermique répliqué de manière fiable sur l'ADN", "source": "synthèses ICNIRP / OMS" }
+    ],
+    "established": [
+      "Aucune étude de qualité n'a démontré d'effet sanitaire des radiofréquences sous les normes d'exposition.",
+      "Le seul effet biologique prouvé est thermique, avec de grandes marges de sécurité."
+    ],
+    "debated": [
+      "Certains rapports (Rapport ANSES 2019, CIRC classe les champs électromagnétiques comme « peut-être cancérogènes » catégorie 2B) appellent à poursuivre la recherche sur l'exposition à long terme.",
+      "Les bandes millimétriques 26 GHz sont peu déployées : les données de mesure long terme manquent encore."
+    ],
+    "takeaway": "La 5G n'est pas plus dangereuse que la 4G sur le plan physique ; l'incertitude porte sur le très long terme, pas sur la cancérogénicité.",
+    "sources": [
+      "ICNIRP, Guidelines 2020",
+      "ANSES, Avis 5G et santé, 2019",
+      "ANFR, campagnes de mesure 2022-2024"
+    ],
+    "readingMinutes": 3
+  },
+  {
+    "id": "sante-eau-2l",
+    "category": "sante",
+    "myth": "« Il faut boire 2 litres d'eau par jour »",
+    "title": "La règle des 2 litres",
+    "hook": "Aucune étude ne fixe un volume universel : les besoins varient du simple au double selon l'activité, le climat et l'alimentation.",
+    "mechanism": [
+      "L'origine des « 8 verres » est floue ; une piste la fait remonter à une recommandation américaine de 1945 dont la phrase suivante (« une partie provient des aliments ») est systématiquement oubliée.",
+      "Les besoins réels vont de ~1,5 L à 4+ L/jour selon la transpiration, et l'eau des aliments (fruits, soupes, café) compte dans l'apport total.",
+      "Chez une personne en bonne santé, la soif est un régulateur fiable. Les cas où il faut forcer la prise de boissons sont médicaux (lithiase rénale, etc.) ou liés à un effort prolongé.",
+      "Les reins éliminent l'excès d'eau jusqu'à ~0,8-1 L/heure ; l'hyponatrémie de dilution (trop d'eau) est un vrai risque chez les sportifs d'endurance."
+    ],
+    "figures": [
+      { "value": "1,5 à 4 L", "label": "plage réelle des besoins hydriques quotidiens selon l'activité et le climat", "source": "EFSA, Dietary Reference Values 2010" },
+      { "value": "~20-30 %", "label": "part de l'apport hydrique issue des aliments solides", "source": "EFSA 2010" },
+      { "value": "1945", "label": "année de la recommandation « 8 verres » dont la précision suivante est toujours omise", "source": "US Food and Nutrition Board, 1945" }
+    ],
+    "established": [
+      "Il n'existe pas de volume universel recommandé pour tous.",
+      "La soif suffit à réguler les apports chez l'adulte sain, au quotidien."
+    ],
+    "debated": [
+      "Le lien entre hydratation et certaines maladies (rénale, cardiovasculaire) est étudié mais les essais randomisés manquent.",
+      "L'efficacité de « boire pour la peau » est faiblement documentée."
+    ],
+    "takeaway": "Buvez quand vous avez soim, un peu plus quand il fait chaud ou que vous transpirez ; le « 2 litres » est une approximation marketing, pas une norme physiologique.",
+    "sources": [
+      "EFSA Panel on Dietetic Products, Dietary Reference Values for water, 2010",
+      "Institute of Medicine (US), Dietary Reference Intakes for Water, 2005",
+      "Heinz Valtin, « No scientific basis for 8 × 8 », American Journal of Physiology, 2002"
+    ],
+    "readingMinutes": 3
+  },
+  {
+    "id": "sante-sucre-hyperactivite",
+    "category": "sante",
+    "myth": "« Le sucre rend les enfants hyperactifs »",
+    "title": "Sucre et hyperactivité",
+    "hook": "Les essais en double aveugle ne trouvent aucun effet du sucre sur l'hyperactivité : l'effet observé vient des attentes des parents.",
+    "mechanism": [
+      "Dans les essais où ni l'enfant ni le parent ne savent si la boisson contient du sucre, les parents classent comme « agités » les enfants qu'ils croivent avoir eu du sucre, indépendamment de ce qu'ils ont réellement bu.",
+      "Le sucre est absorbé rapidement et peut donner un pic d'énergie bref, mais pas de « crise d'hyperactivité » au sens clinique (TDAH).",
+      "L'association vient du contexte : anniversaires, fêtes, excitation, heures tardives, moments où l'on sert justement des sucreries."
+    ],
+    "figures": [
+      { "value": "16", "label": "études en double aveugle analysées, aucun effet du sucre sur le comportement", "source": "Wolraich, Wilson, White, JAMA 1995" },
+      { "value": "x1", "label": "effet placebo des attentes parentales, indépendant du sucre réel consommé", "source": "Hoover & Milich, J Abnorm Child Psychol, 1994" },
+      { "value": "n.s.", "label": "absence de lien dose-réponse dans les cohortes TDAH", "source": "méta-analyses Wolraich et al." }
+    ],
+    "established": [
+      "Aucun effet causal du sucre sur l'hyperactivité n'est démontré chez l'enfant.",
+      "Le sucre reste mauvais pour les dents et le poids : ce n'est pas une carte blanche."
+    ],
+    "debated": [
+      "Une petite minorité d'enfants avec sensibilité alimentaire pourrait réagir différemment, mais les données sont maigres.",
+      "Les effets des édulcorants et des colorants sur le comportement restent à l'étude."
+    ],
+    "takeaway": "Le lien sucre-hyperactivité est un effet d'attente bien documenté, pas une réalité physiologique.",
+    "sources": [
+      "Wolraich, Wilson, White, The effect of sugar on behavior in children, JAMA, 1995",
+      "Hoover & Milich, Effects of sugar ingestion expectancies, 1994"
+    ],
+    "readingMinutes": 3
+  },
+  {
+    "id": "sante-bio",
+    "category": "sante",
+    "myth": "« Le bio est bien plus nutritif que le conventionnel »",
+    "title": "Bio : nutriments ou pesticides ?",
+    "hook": "Sur les nutriments, le bio ne fait pas mieux ; l'avantage démontré du bio est la réduction de l'exposition aux pesticides.",
+    "mechanism": [
+      "Les analyses comparant la composition en vitamines et minéraux ne montrent pas de différence nutritionnelle significative et reproductible entre bio et conventionnel.",
+      "Ce qui distingue clairement le bio, c'est l'absence (ou la quasi-absence) de pesticides de synthèse et d'antibiotiques en élevage, avec des effets démontrés sur la qualité de l'eau et les résidus dans les urines des consommateurs.",
+      "L'agriculture bio utilise aussi des pesticides « naturels » (cuivre, pyréthrines), qui ne sont pas inoffensifs pour l'environnement à forte dose."
+    ],
+    "figures": [
+      { "value": "≈ égaux", "label": "teneurs en vitamines et minéraux bio vs conventionnel", "source": "méta-analyses (Smith-Spangler et al., Ann Intern Med 2012 ; Dangour et al., 2009)" },
+      { "value": "-30 %", "label": "fréquence de résidus de pesticides dans les aliments bio vs conventionnel", "source": "EFSA, rapports pesticides" },
+      { "value": "-70 %", "label": "abondance des pesticides synthétiques retrouvés dans les urines en semaine bio, étude française", "source": "Berman et al., Environ Int 2022 (étude BioNutrinet)" }
+    ],
+    "established": [
+      "Pas de supériorité nutritionnelle claire du bio.",
+      "Le bio réduit fortement l'exposition aux pesticides de synthèse, chez les agriculteurs comme chez les consommateurs."
+    ],
+    "debated": [
+      "Les effets à long terme des faibles doses de pesticides sur la santé : les avis divergent selon les études épidémiologiques.",
+      "Le rendement plus faible du bio (~20 % en moyenne) pose une vraie question de surfaces agricoles, très discutée."
+    ],
+    "takeaway": "Le bio, ce n'est pas « plus de vitamines », c'est « moins de pesticides » ; les deux débats sont souvent confondus.",
+    "sources": [
+      "Smith-Spangler et al., Are Organic Foods Safer or Healthier?, Annals of Internal Medicine, 2012",
+      "BioNutrinet-Santé / Berman et al., Environ Int, 2022",
+      "EFSA, rapports annuels sur les pesticides"
+    ],
+    "readingMinutes": 3
+  }
+]

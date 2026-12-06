@@ -1,0 +1,194 @@
+[
+  {
+    "id": "eco-immigration",
+    "category": "economie",
+    "myth": "« L'immigration coûte cher à la France »",
+    "title": "Immigration et finances publiques",
+    "hook": "Le solde budgétaire de l'immigration dépend surtout de l'âge des arrivants, pas de leur origine.",
+    "mechanism": [
+      "Un migrant type arrive en France à ~25-30 ans, travaille pendant des décennies, cotise (impôts, cotisations sociales) et ne perçoit sa retraite que bien plus tard. Le calcul fiscal compare donc des cotisations versées à des prestations reçues sur un cycle de vie.",
+      "L'effet net dépend du taux d'emploi : un migrant en emploi est contributeur net quasi partout ; un chômeur, natif ou migrant, est un coût net. La variable clé est l'intégration au marché du travail, pas la nationalité.",
+      "À long terme, l'effet principal de l'immigration est démographique : elle rajeunit la pyramide des âges et amortit le vieillissement qui pèse sur les retraites."
+    ],
+    "figures": [
+      { "value": "+0,5 à +1 point de PIB", "label": "effet net de l'immigration sur les finances publiques françaises, scénario central", "source": "OCDE, International Migration Outlook 2024" },
+      { "value": "~30 ans", "label": "âge médian d'arrivée des migrants en France", "source": "INSEE, 2023" },
+      { "value": "~1", "label": "ratio cotisations reçues / prestations versées sur le cycle de vie", "source": "OCDE, 2024" }
+    ],
+    "established": [
+      "Les migrants arrivent en moyenne plus jeunes que la population hôte et cotisent avant de percevoir des retraites.",
+      "Le taux d'emploi des migrants est inférieur à celui des natifs en France ; combler cet écart améliorerait le solde net."
+    ],
+    "debated": [
+      "L'ampleur exacte du gain net varie fortement selon les hypothèses (taux d'emploi, prestations familiales, horizon temporel).",
+      "Les effets sur les salaires des moins qualifiés : la plupart des études trouvent un effet faible, mais les magnitudes sont discutées."
+    ],
+    "takeaway": "L'immigration est plutôt neutre à positive pour les finances publiques françaises, à condition que les migrants accèdent à l'emploi.",
+    "sources": [
+      "OCDE, International Migration Outlook 2024",
+      "INSEE, tableaux de l'économie française, 2023",
+      "France Stratégie, note d'analyse, 2020"
+    ],
+    "readingMinutes": 3
+  },
+  {
+    "id": "eco-impots-riches",
+    "category": "economie",
+    "myth": "« Les riches paient tous les impôts en France »",
+    "title": "Qui paie vraiment l'impôt ?",
+    "hook": "Les 1 % les plus riches paient une part énorme de l'impôt sur le revenu, mais l'impôt sur le revenu n'est qu'un tiers des prélèvements.",
+    "mechanism": [
+      "Il faut distinguer l'impôt sur le revenu (IR), très concentré sur les hauts revenus, des autres prélèvements : TVA, CSG, cotisations, taxes sur la consommation, qui pèsent proportionnellement plus sur les revenus modestes.",
+      "Quand on additionne tous les prélèvements obligatoires, le système français devient à peu près proportionnel : chacun paie environ 45-50 % de son revenu, du SMIC au top 1 %.",
+      "La concentration de l'IR s'explique par sa forte progressivité : 70 % des foyers ne le paient pas, alors que la CSG et la TVA touchent tout le monde."
+    ],
+    "figures": [
+      { "value": "~28 %", "label": "part de l'IR payée par les 1 % les plus aisés", "source": "Ministère de l'Économie, DGFiP, 2023" },
+      { "value": "~70 %", "label": "foyers imposables à l'IR en 2024", "source": "Loi de finances 2024" },
+      { "value": "45-50 %", "label": "taux de prélèvements obligatoires tous impôts confondus, quasi uniforme sur la distribution", "source": "IPP (Institut des politiques publiques), 2024" }
+    ],
+    "established": [
+      "L'IR est fortement progressif et très concentré sur les hauts revenus.",
+      "La TVA et la CSG sont régressives : elles pèsent davantage en proportion des revenus modestes."
+    ],
+    "debated": [
+      "L'impôt de solidarité sur la fortune (ISF/IFI) : son impact sur l'exil fiscal et l'investissement reste disputé.",
+      "La progressivité optimale du système dans son ensemble est un choix politique, pas un fait scientifique."
+    ],
+    "takeaway": "Les riches paient l'essentiel de l'IR, mais l'ensemble des prélèvements français est à peu près proportionnel.",
+    "sources": [
+      "IPP, Les prélèvements obligatoires en France, 2024",
+      "DGFiP, statistiques sur l'IR 2023",
+      "OFCE, analyses fiscales"
+    ],
+    "readingMinutes": 3
+  },
+  {
+    "id": "eco-euro-prix",
+    "category": "economie",
+    "myth": "« Depuis l'euro, tout a explosé »",
+    "title": "L'euro a-t-il fait monter les prix ?",
+    "hook": "Le passage à l'euro a créé un effet d'appréhension sur les prix courants, mais l'inflation mesurée est restée basse pendant 20 ans.",
+    "mechanism": [
+      "En 2002, le sentiment d'inflation a dépassé l'inflation réelle : les consommateurs surévaluent les prix des achats fréquents (café, baguette) et sous-évaluent ceux des dépenses rares (électronique, habillement) qui baissaient.",
+      "Les études économétriques estiment l'effet « arrondissement de conversion » entre 0,1 et 0,4 point d'inflation cumulé sur la période du passage, une fois pour toutes, pas chaque année.",
+      "Après 2002, la zone euro a connu l'une des inflations les plus basses de son histoire (~1,5 %/an jusqu'en 2020), avant le choc de 2022-2023 lié à l'énergie et à la post-Covid, sans lien avec la monnaie."
+    ],
+    "figures": [
+      { "value": "0,1-0,4 pt", "label": "hausse des prix attribuée au changeover, une fois pour toutes", "source": "BCE, études sur l'arrondissement des prix" },
+      { "value": "~1,5 %/an", "label": "inflation moyenne de la zone euro 2002-2020", "source": "Eurostat" },
+      { "value": "x2,4", "label": "écart entre inflation perçue et inflation réelle en France en 2002-2004", "source": "INSEE, enquêtes sur l'inflation perçue" }
+    ],
+    "established": [
+      "L'inflation mesurée en France est restée basse de 2002 à 2020.",
+      "Les prix fréquents (bar, restaurant) ont augmenté plus vite que les prix rares, ce qui a nourri la perception d'une hausse généralisée."
+    ],
+    "debated": [
+      "L'ampleur exacte de l'effet d'arrondissement varie selon les pays et les catégories.",
+      "La perte de repères de prix après le changeover a durablement modifié l'inflation perçue ; son ampleur est discutée."
+    ],
+    "takeaway": "L'euro a causé une petite hausse ponctuelle, mais la flambée ressentie vient surtout d'un biais de perception et du choc énergétique de 2022.",
+    "sources": [
+      "BCE, The euro and price convergence",
+      "INSEE, inflation perçue et inflation mesurée",
+      "Eurostat, indices des prix HICP"
+    ],
+    "readingMinutes": 3
+  },
+  {
+    "id": "eco-dette",
+    "category": "economie",
+    "myth": "« La dette publique, c'est laisser la facture à nos enfants »",
+    "title": "Dette publique : la mécanique",
+    "hook": "Une dette est insoutenable si elle croît plus vite que l'économie ; sinon, elle peut se stabiliser sans jamais être remboursée.",
+    "mechanism": [
+      "Ce qui compte n'est pas le niveau de la dette mais sa trajectoire : si le taux d'intérêt (r) est inférieur à la croissance (g), une dette peut se stabiliser, voire baisser, avec un déficit primaire nul ou même légèrement positif.",
+      "Aucun État ne « rembourse » sa dette comme un ménage : il la roule en émettant de nouveaux titres. Le Japon vit avec 250 % de dette/PIB sans défaut, car sa dette est libellée dans sa propre monnaie.",
+      "Le vrai risque n'est pas moral mais budgétaire : quand r > g, la charge d'intérêts boule de neige et évince les dépenses utiles (éducation, santé)."
+    ],
+    "figures": [
+      { "value": "r < g", "label": "condition de soutenabilité d'une dette publique", "source": "théorie de la dynamique de la dette (Blanchard, 2019)" },
+      { "value": "~250 %", "label": "dette publique du Japon / PIB sans défaut de paiement", "source": "FMI, 2024" },
+      { "value": "~60 Mds €/an", "label": "charge d'intérêts de l'État français (hors inflation de la dette)", "source": "INSEE / Loi de programmation des finances publiques, 2024" }
+    ],
+    "established": [
+      "Une dette en monnaie propre ne peut pas contraindre un État à un défaut involontaire de la même manière qu'un ménage.",
+      "La charge d'intérêts française est en forte hausse et pèse sur le budget."
+    ],
+    "debated": [
+      "Le seuil de dette « dangereux » (les fameux 90 % de PIB de Reinhart-Rogoff) a été invalidé par des erreurs de calcul, et fait toujours débat.",
+      "À partir de quel niveau la confiance des marchés se retourne : aucune valeur universelle n'existe."
+    ],
+    "takeaway": "La dette publique ne se rembourse pas comme un crédit immobilier ; le vrai enjeu est la course entre taux d'intérêt et croissance.",
+    "sources": [
+      "Olivier Blanchard, Public Debt and Low Interest Rates, AEA 2019",
+      "FMI, World Economic Outlook, base de données dette publique",
+      "Herndon, Ash, Pollin, Does High Public Debt Consistently Stifle Economic Growth?, 2014"
+    ],
+    "readingMinutes": 3
+  },
+  {
+    "id": "eco-or",
+    "category": "economie",
+    "myth": "« L'or est un investissement sûr et toujours rentable »",
+    "title": "L'or : valeur refuge ou bijou spéculatif ?",
+    "hook": "L'or ne produit rien, ne verse aucun dividende, et sur certaines décennies il a détruit de la valeur réelle.",
+    "mechanism": [
+      "L'or ne génère aucun flux : pas de dividendes, pas de loyers, pas d'intérêts. Sa valeur ne dépend que de ce qu'un acheteur futur acceptera de payer.",
+      "Après le pic de 1980 (guerre froide, inflation), l'or a perdu ~65 % de sa valeur réelle en 20 ans, avant de récupérer son niveau réel seulement vers 2007.",
+      "L'or protège bien contre certaines crises (dévaluation, inflation forte), mais sur le long terme, les actions mondiales l'ont historiquement nettement surperformé."
+    ],
+    "figures": [
+      { "value": "-65 %", "label": "perte de valeur réelle de l'or entre 1980 et 2000", "source": "calculs sur World Gold Council / séries réelles" },
+      { "value": "0 %", "label": "revenu récurrent produit par une once d'or", "source": "nature de l'actif" },
+      { "value": "x15", "label": "multiplication de la dette mondiale depuis 2000 vs rendement réel des actions supérieur à l'or sur la même période", "source": "Dimson-Marsh-Staunton, Credit Suisse Global Investment Returns" }
+    ],
+    "established": [
+      "L'or a une volatilité comparable à celle des actions, sans le rendement.",
+      "L'or est un bon couvertif historique contre les phases d'inflation très élevée."
+    ],
+    "debated": [
+      "Le poids « optimal » de l'or dans un portefeuille : les études varient de 0 à 10 %.",
+      "L'or en période de taux réels positifs : ses performances sont sensibles à la politique monétaire, mais la prévision reste impossible."
+    ],
+    "takeaway": "L'or amortit certains chocs, mais ce n'est ni un placement « sûr » ni un placement toujours rentable.",
+    "sources": [
+      "Dimson, Marsh, Staunton, Global Investment Returns Yearbook",
+      "World Gold Council",
+      "Robert Shiller, Irrational Exuberance"
+    ],
+    "readingMinutes": 3
+  },
+  {
+    "id": "eco-taxe-france",
+    "category": "economie",
+    "myth": "« La France est le pays le plus taxé du monde »",
+    "title": "La France, recordman des prélèvements ?",
+    "hook": "La France a le taux de prélèvements le plus élevé de l'OCDE, mais ce chiffre cache le modèle social qu'il finance.",
+    "mechanism": [
+      "Avec ~46-47 % du PIB, la France est effectivement en tête de l'OCDE pour les prélèvements obligatoires.",
+      "Mais plus de la moitié de ces prélèvements revient directement sous forme de prestations sociales : retraites, santé, famille. Le « revenu disponible » des Français, après redistribution, est moins inégalitaire que celui de la plupart des pays comparables.",
+      "La vraie comparaison n'est donc pas « impôt vs pas d'impôt » mais « quelles services reçoit-on en retour »."
+    ],
+    "figures": [
+      { "value": "~46 %", "label": "part des prélèvements obligatoires dans le PIB français", "source": "OCDE, Revenue Statistics 2024" },
+      { "value": "~32 %", "label": "moyenne OCDE des prélèvements obligatoires", "source": "OCDE, 2024" },
+      { "value": "1er / 38", "label": "rang de la France pour la redistribution réduisant les inégalités", "source": "OCDE, Income Distribution Database" }
+    ],
+    "established": [
+      "La France a le taux de prélèvements le plus élevé de l'OCDE.",
+      "Le système français réduit davantage les inégalités de revenus que la plupart des pays comparables."
+    ],
+    "debated": [
+      "L'effet des prélèvements élevés sur la croissance : les études sont partagées selon les secteurs et les périodes.",
+      "L'efficacité du modèle social français est fortement discutée : l'opinion dépend du poids qu'on donne à l'égalité vs la performance."
+    ],
+    "takeaway": "Oui, la France est la championne des prélèvements, mais ce classement seul ne dit rien de ce que les Français en reçoivent.",
+    "sources": [
+      "OCDE, Revenue Statistics 2024",
+      "OCDE, Income Distribution Database",
+      "INSEE, comptes de la redistribution"
+    ],
+    "readingMinutes": 3
+  }
+]

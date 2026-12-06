@@ -1,0 +1,166 @@
+[
+  {
+    "id": "tech-ia-comprend",
+    "category": "technologie",
+    "myth": "« Les IA comprennent ce qu'elles disent »",
+    "title": "Comprendre ou prédire ?",
+    "hook": "Les grands modèles de langage prédisent le mot suivant ; ils ne raisonnent pas comme un humain, même s'ils en donnent parfois l'illusion.",
+    "mechanism": [
+      "Un modèle comme GPT ou Mistral est entraîné à prédire le prochain mot (token) à partir de milliards de textes. Il construit des représentations statistiques très riches, mais sans expérience du monde ni intention.",
+      "Cela explique à la fois leurs forces (style, synthèse, traduction, code courant) et leurs faiblesses : « hallucinations » (réponses plausibles mais fausses), absence de mémoire fiable du contexte long, difficulté sur les maths multi-étapes.",
+      "Dire « l'IA comprend » ou « l'IA ne comprend pas » est un faux débat tant qu'on ne définit pas « comprendre ». Ce qui est sûr : elle n'a ni conscience, ni but propre, ni accès vérifié à la vérité.",
+      "La tendance actuelle est de les rendre plus fiables en les branchant sur des outils (recherche, calcul, exécution de code) plutôt qu'en espérant qu'ils « sachent »."
+    ],
+    "figures": [
+      { "value": "~1", "label": "objectif d'entraînement : maximiser la probabilité du token suivant", "source": "architecture Transformer, Vaswani et al. 2017" },
+      { "value": "> 1 000 Mds", "label": "paramètres des plus grands modèles de langage actuels", "source": "publications des laboratoires (Mistral, OpenAI, Google, etc.)" },
+      { "value": "15-30 %", "label": "taux de réponses fausses sur des questions complexes factuelles, selon les benchmarks d'hallucination", "source": "études benchmarks HALU / TruthfulQA, 2023-2024" }
+    ],
+    "established": [
+      "Ces modèles sont entraînés par prédiction du texte, pas par raisonnement symbolique.",
+      "Ils peuvent produire des affirmations fausses avec aplomb (« hallucinations »)."
+    ],
+    "debated": [
+      "Si les représentations internes constituent une forme de « compréhension » : débat philosophique et scientifique ouvert (interprétabilité mécaniste).",
+      "Les capacités dites « émergentes » : réel phénomène ou artefact de mesure ?"
+    ],
+    "takeaway": "Utiliser une IA générative comme un collaborateur très documenté mais parfois inventif : jamais comme une source fiable en soi.",
+    "sources": [
+      "Vaswani et al., Attention Is All You Need, 2017",
+      "TruthfulQA, benchmarks d'hallucination, 2023-2024",
+      "Oak Ridge / INTERPRET, travaux d'interprétabilité"
+    ],
+    "readingMinutes": 3
+  },
+  {
+    "id": "tech-dark-mode",
+    "category": "technologie",
+    "myth": "« Le dark mode économise beaucoup de batterie »",
+    "title": "Dark mode et batterie",
+    "hook": "Sur écran OLED, le mode sombre économise de la batterie, mais l'ampleur dépend énormément de la luminosité : souvent quelques pourcents, pas 40 %.",
+    "mechanism": [
+      "Sur OLED, chaque pixel émet sa propre lumière : afficher du noir éteint le pixel. Un écran clair à pleine luminosité consomme beaucoup plus qu'un écran sombre.",
+      "Les mesures montrent des économies de ~3-9 % à luminosité normale (~30-50 %), et jusqu'à ~40 % en usage intensif plein écran à 100 % de luminosité.",
+      "Sur écran LCD (rétroéclairage permanent), le dark mode ne change quasiment rien : les pixels sont éclairés pareil.",
+      "Le plus grand levier d'économie de batterie reste la luminosité et le temps d'écran allumé, pas la couleur du thème."
+    ],
+    "figures": [
+      { "value": "3-9 %", "label": "économie moyenne mesurée en dark mode sur OLED, à luminosité normale", "source": "Purdue University, étude Dark Mode, 2021" },
+      { "value": "jusqu'à ~40 %", "label": "économie en usage plein écran (vidéo, lecture) à 100 % de luminosité", "source": "Purdue University, 2021" },
+      { "value": "0 %", "label": "effet du dark mode sur un écran LCD", "source": "principe du rétroéclairage permanent" }
+    ],
+    "established": [
+      "Le dark mode économise de la batterie uniquement sur OLED.",
+      "L'économie est significative surtout à forte luminosité et en usage plein écran."
+    ],
+    "debated": [
+      "La lisibilité en mode sombre (fatigue visuelle, myopie) : les études ophtalmologiques sont partagées.",
+      "L'impact réel dépend de l'app : cartes claires, vidéos, contenus clairs annulent en partie l'économie."
+    ],
+    "takeaway": "Le dark mode aide, surtout en plein soleil à luminosité maximale ; baisser la luminosité reste le vrai levier.",
+    "sources": [
+      "Purdue University, How dark mode affects smartphone battery life, 2021",
+      "Google, documentation Android dark theme"
+    ],
+    "readingMinutes": 2
+  },
+  {
+    "id": "tech-megapixels",
+    "category": "technologie",
+    "myth": "« Plus de mégapixels = meilleures photos »",
+    "title": "Mégapixels et qualité photo",
+    "hook": "Au-delà d'un certain seuil, plus de mégapixels n'améliore pas la photo ; la taille du capteur et du traitement logiciel comptent bien plus.",
+    "mechanism": [
+      "Un mégapixel de plus augmente la résolution, mais la qualité perçue dépend d'abord de la lumière captée : taille physique du capteur, ouverture de l'objectif, qualité optique.",
+      "Sur un smartphone, empiler des dizaines de mégapixels sur un minuscule capteur donne des pixels plus petits, donc plus de bruit en basse lumière, sauf technique de « pixel binning » (fusion de pixels).",
+      "Les avancées récentes en photo mobile viennent surtout du traitement logiciel (HDR, fusion d'images, « computational photography ») et de capteurs plus grands, pas du comptage de mégapixels.",
+      "Pour partager sur les réseaux, une 12 Mpx suffit largement : les écrans affichent au plus ~8 Mpx (4K)."
+    ],
+    "figures": [
+      { "value": "12 Mpx", "label": "résolution suffisante pour la quasi-totalité des usages grand public", "source": "compare écran 4K ~8 Mpx" },
+      { "value": "×936", "label": "surface d'un capteur plein format comparée à celle d'un capteur de smartphone courant", "source": "calculs de tailles de capteurs (1\" vs plein format)" },
+      { "value": "200 Mpx", "label": "capteurs smartphones actuels utilisant le binning pour de meilleures performances basse lumière", "source": "Samsung ISOCELL, Sony" }
+    ],
+    "established": [
+      "La taille du capteur et l'optique déterminent davantage la qualité que le nombre de mégapixels.",
+      "Les photos de nuit et le HDR dépendent surtout du logiciel de traitement."
+    ],
+    "debated": [
+      "Le pixel binning dégrade-t-il le piqué en pleine résolution : les compromis exacts varient selon les capteurs.",
+      "L'apport réel de l'IA dans le traitement photo : « fausse » netteté vs fidélité, débat esthétique et technique."
+    ],
+    "takeaway": "Pour choisir un appareil photo, regardez la taille du capteur et les exemples basse lumière, pas la course aux mégapixels.",
+    "sources": [
+      "DPReview, articles sur les capteurs smartphones",
+      "Samsung ISOCELL, documentation technique",
+      "Stanford, cours CS 178 (photographie numérique)"
+    ],
+    "readingMinutes": 3
+  },
+  {
+    "id": "tech-ecoute",
+    "category": "technologie",
+    "myth": "« Mon téléphone m'écoute pour me cibler des pubs »",
+    "title": "Écoute micro ou profilage ?",
+    "hook": "Aucune étude n'a trouvé de preuve d'écoute micro permanente ; les réseaux sociaux n'en ont pas besoin, ils savent déjà tout par vos métadonnées.",
+    "mechanism": [
+      "Les analyses de trafic réseau sur des téléphones n'ont jamais détecté de flux audio reconnu (voix) expédié en continu vers les serveurs publicitaires ; l'envoi continu serait de plus consommateur et détectable.",
+      "L'illusion vient du ciblage par inférence : vos recherches, vos déplacements (localisation), vos contacts, vos visites de sites, et surtout les profils d'intérêts achetés entre annonceurs suffisent à prédire vos envies, y compris celles que vous n'avez exprimées nulle part à voix haute.",
+      "La Cambridge Analytica et les affaires de données ont montré que le vrai produit, c'est le profil comportemental, pas l'écoute.",
+      "Attention : autoriser le micro pour des apps qui l'utilisent vraiment (assistant vocal) reste une surface de risque réelle, à distinguer du mythe de l'écoute publicitaire généralisée."
+    ],
+    "figures": [
+      { "value": "0", "label": "preuve technique d'écoute micro publicitaire permanente détectée dans les analyses de trafic", "source": "études académiques (Pernisco, 2018 ; Privacy International)" },
+      { "value": "~3 000", "label": "points de données par personne utilisés en moyenne par les annonceurs pour le ciblage", "source": "rapports IAB / Electronic Frontier Foundation" },
+      { "value": "> 90 %", "label": "des revenus publicitaires de Google et Meta basés sur le profilage, sans micro", "source": "rapports annuels Alphabet / Meta" }
+    ],
+    "established": [
+      "Aucune preuve d'écoute micro massive pour la publicité n'a jamais été établie.",
+      "Le ciblage par métadonnées et historique est largement suffisant pour expliquer les pubs « prémonitoires »."
+    ],
+    "debated": [
+      "Des cas isolés d'apps enfreignant les règles existent ; l'étendue exacte de ces abus est difficile à mesurer.",
+      "Le degré de précision du profilage et ses limites légales (RGPD) évoluent avec la réglementation."
+    ],
+    "takeaway": "Ils ne vous écoutent pas : ils vous profilent, et c'est déjà bien plus efficace (et moins coûteux en batterie).",
+    "sources": [
+      "Privacy International, analyses de trafic applicatif",
+      "Electronic Frontier Foundation, articles sur le ciblage",
+      "IAB, State of Data Usage"
+    ],
+    "readingMinutes": 3
+  },
+  {
+    "id": "tech-ve-batterie",
+    "category": "technologie",
+    "myth": "« Les voitures électriques polluent plus à cause de la batterie »",
+    "title": "VE : le point mort carbone",
+    "hook": "Fabriquer une batterie émet plus de CO2 que la construction d'une voiture thermique, mais sur la durée de vie le VE rattrape ce surcoût en 1 à 2 ans d'usage moyen.",
+    "mechanism": [
+      "La fabrication d'une batterie lithium-ion émet ~60-100 kg CO2e par kWh de capacité. Une batterie de 60 kWh représente donc ~4-6 tonnes de CO2, contre ~1-2 tonnes pour la construction du reste du véhicule.",
+      "Une voiture thermique émet ~120-192 g CO2/km en usage. Un VE émet, à l'usage, seulement le CO2 de l'électricité qu'il consomme (~15-20 kWh/100 km), selon le mix électrique du pays.",
+      "Résultat : le VE « rembourse » son surcoût de fabrication après ~15 000-40 000 km en Europe, puis émet 3 à 5 fois moins que le thermique sur le reste de sa vie.",
+      "Le clivage réel se situe ailleurs : extraction des métaux (lithium, cobalt), recyclage des batteries, et mix électrique du pays."
+    ],
+    "figures": [
+      { "value": "60-100 kg CO2e/kWh", "label": "empreinte de fabrication d'une batterie lithium-ion (tendance à la baisse)", "source": "ICCT, 2021 ; Transport & Environment" },
+      { "value": "15 000-40 000 km", "label": "kilométrage de « point mort » carbone d'un VE en Europe", "source": "ICCT, 2021" },
+      { "value": "-60 à -70 %", "label": "émissions totales de CO2 d'un VE sur son cycle de vie vs thermique, mix électrique européen moyen", "source": "T&E, 2022" }
+    ],
+    "established": [
+      "Sur la durée de vie complète, un VE émet nettement moins de CO2 qu'un thermique, même en tenant compte de la batterie.",
+      "L'empreinte de fabrication des batteries baisse régulièrement avec la décarbonation des usines."
+    ],
+    "debated": [
+      "L'impact de l'extraction minière (lithium, cobalt, terres rares) : env., social et géopolitique, très discuté selon les filières.",
+      "Le taux réel de recyclage des batteries à grande échelle reste à construire dans la décennie."
+    ],
+    "takeaway": "Le VE part avec un « handicap carbone » à la fabrication mais le rattrape en 1-2 ans ; le vrai débat est minier et électrique.",
+    "sources": [
+      "ICCT, Life-cycle assessment of electric vehicles, 2021",
+      "Transport & Environment, 2022",
+      "AIE (IEA), Global EV Outlook 2024"
+    ],
+    "readingMinutes": 3
+  }
+]
