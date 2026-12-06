@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Veritas",
+    "slug": "veritas",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "description": "L'outil de micro-apprentissage par la preuve : des cartes de vérité de 3 minutes pour comprendre les idées reçues.",
+    "backgroundColor": "#0F1222",
+    "splash": {
+      "backgroundColor": "#0F1222",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.veritas"
+    },
+    "android": {
+      "package": "app.veritas",
+      "adaptiveIcon": {
+        "backgroundColor": "#0F1222"
+      }
+    }
+  }
+}
